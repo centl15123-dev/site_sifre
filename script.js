@@ -1,0 +1,3 @@
+const numberMap={0:"@",1:"#",2:"$",3:"%",4:"&",5:"?",6:"!",7:"+",8:"~",9:"="};const symbolMap={};for(let k in numberMap){symbolMap[numberMap[k]]=k;}
+function sifreleMetin(){let i=document.getElementById("metin").value,o="";for(let c of i){o+=numberMap[c]!==undefined?numberMap[c]+"*":c;}document.getElementById("sonuc").value=o;}
+function cozMetin(){let i=document.getElementById("metin").value,o="",b="";for(let c of i){if(c==="*"){o+=symbolMap[b]!==undefined?symbolMap[b]:b;b="";}else if(symbolMap[c]!==undefined){b+=c;}else{if(b.length>0){o+=symbolMap[b]!==undefined?symbolMap[b]:b;b="";}o+=c;}}if(b.length>0){o+=symbolMap[b]!==undefined?symbolMap[b]:b;}document.getElementById("sonuc").value=o;}
